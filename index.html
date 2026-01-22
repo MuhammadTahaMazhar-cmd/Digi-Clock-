@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeMate - Smart World Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body-bg">
+
+    <div class="main-container">
+        <div class="cartoon-box">
+            <div class="face" id="clock-face">
+                <div class="eye-container">
+                    <div class="eye"><div class="pupil"></div></div>
+                    <div class="eye"><div class="pupil"></div></div>
+                </div>
+                <div class="mouth" id="mouth"></div>
+            </div>
+        </div>
+
+        <div class="clock-card">
+            <h2 id="date-text">Loading Date...</h2>
+            <div class="time-display">
+                <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+                <small id="ampm">AM</small>
+            </div>
+            
+            <div class="btn-group">
+                <button onclick="toggleFormat()">12/24H Format</button>
+                <button onclick="toggleTheme()">🌓 Toggle Theme</button>
+            </div>
+        </div>
+
+        <div class="world-clock">
+            <input type="text" id="cityInput" placeholder="Enter city (e.g. London)">
+            <button onclick="getWorldTime()">Search Time</button>
+            <p id="world-res"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
